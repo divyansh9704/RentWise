@@ -1,0 +1,230 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 420" width="100%" height="100%">
+  <defs>
+    <!-- Background Gradients -->
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0a0f1d" />
+      <stop offset="50%" stop-color="#061c18" />
+      <stop offset="100%" stop-color="#03110e" />
+    </linearGradient>
+    <linearGradient id="emeraldGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#10b981" />
+      <stop offset="50%" stop-color="#14b8a6" />
+      <stop offset="100%" stop-color="#06b6d4" />
+    </linearGradient>
+    <linearGradient id="accentGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#10b981" stop-opacity="0.2" />
+      <stop offset="100%" stop-color="#06b6d4" stop-opacity="0.02" />
+    </linearGradient>
+    <linearGradient id="cardGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#0f2b26" stop-opacity="0.8" />
+      <stop offset="100%" stop-color="#091b17" stop-opacity="0.9" />
+    </linearGradient>
+    <radialGradient id="glowPulse" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#10b981" stop-opacity="0.35" />
+      <stop offset="100%" stop-color="#10b981" stop-opacity="0" />
+    </radialGradient>
+
+    <!-- Filters -->
+    <filter id="softGlow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="8" result="blur" />
+      <feComposite in="SourceGraphic" in2="blur" operator="over" />
+    </filter>
+    <filter id="badgeShadow" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="0" dy="4" stdDeviation="6" flood-color="#000" flood-opacity="0.4" />
+    </filter>
+
+    <style>
+      @keyframes pulseGlow {
+        0%, 100% { opacity: 0.25; transform: scale(1); }
+        50% { opacity: 0.55; transform: scale(1.08); }
+      }
+      @keyframes floatSlow {
+        0%, 100% { transform: translateY(0px); }
+        50% { transform: translateY(-6px); }
+      }
+      @keyframes shimmer {
+        0% { stop-color: #10b981; }
+        50% { stop-color: #38bdf8; }
+        100% { stop-color: #10b981; }
+      }
+      .pulsing-circle {
+        transform-origin: 980px 210px;
+        animation: pulseGlow 5s ease-in-out infinite;
+      }
+      .floating-hud {
+        animation: floatSlow 6s ease-in-out infinite;
+      }
+      .font-display { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif; }
+      .font-mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace; }
+    </style>
+  </defs>
+
+  <!-- Background Base -->
+  <rect width="1200" height="420" rx="16" fill="url(#bgGrad)" stroke="#134e4a" stroke-width="1.5" />
+
+  <!-- Geometric Grid Background Pattern -->
+  <g opacity="0.08" stroke="#10b981" stroke-width="1">
+    <line x1="0" y1="70" x2="1200" y2="70" />
+    <line x1="0" y1="140" x2="1200" y2="140" />
+    <line x1="0" y1="210" x2="1200" y2="210" />
+    <line x1="0" y1="280" x2="1200" y2="280" />
+    <line x1="0" y1="350" x2="1200" y2="350" />
+    <line x1="150" y1="0" x2="150" y2="420" />
+    <line x1="300" y1="0" x2="300" y2="420" />
+    <line x1="450" y1="0" x2="450" y2="420" />
+    <line x1="600" y1="0" x2="600" y2="420" />
+    <line x1="750" y1="0" x2="750" y2="420" />
+    <line x1="900" y1="0" x2="900" y2="420" />
+    <line x1="1050" y1="0" x2="1050" y2="420" />
+  </g>
+
+  <!-- Ambient Glow Behind Right HUD -->
+  <circle cx="980" cy="210" r="160" fill="url(#glowPulse)" class="pulsing-circle" />
+
+  <!-- Top Institutional Bar -->
+  <g transform="translate(60, 44)">
+    <rect x="0" y="0" width="370" height="26" rx="13" fill="#042f2e" stroke="#0d9488" stroke-width="1" />
+    <circle cx="14" cy="13" r="5" fill="#10b981" />
+    <text x="28" y="17" fill="#5eead4" font-size="11" font-weight="600" class="font-display" letter-spacing="0.5">
+      JIIT CSE CAPSTONE MAJOR PROJECT • 2025–2026
+    </text>
+  </g>
+
+  <!-- Main Hero Headline -->
+  <g transform="translate(60, 118)">
+    <text class="font-display" font-size="44" font-weight="800" fill="#ffffff" letter-spacing="-1">
+      RENT<tspan fill="url(#emeraldGrad)">WISE</tspan>
+    </text>
+    <text x="245" y="-6" class="font-mono" font-size="13" font-weight="600" fill="#34d399" letter-spacing="1">
+      [v2.4 LTS]
+    </text>
+    
+    <text y="42" class="font-display" font-size="21" font-weight="500" fill="#93c5fd" letter-spacing="-0.2">
+      AI-Powered Rental Decision Platform &amp; True Cost of Living Engine
+    </text>
+    
+    <text y="74" class="font-display" font-size="14" font-weight="400" fill="#94a3b8" letter-spacing="0.2">
+      Eliminating Asymmetric Information in Urban Indian Housing via Algorithmic Decision Intelligence
+    </text>
+  </g>
+
+  <!-- Left Value Pillar Pills -->
+  <g transform="translate(60, 240)">
+    <!-- Pill 1: True Cost -->
+    <g transform="translate(0, 0)">
+      <rect width="180" height="42" rx="8" fill="#0f2922" stroke="#10b981" stroke-width="1" />
+      <circle cx="22" cy="21" r="9" fill="#10b981" fill-opacity="0.2" />
+      <text x="22" y="25" text-anchor="middle" fill="#34d399" font-size="12" font-weight="700">₹</text>
+      <text x="40" y="18" fill="#e2e8f0" font-size="12" font-weight="600" class="font-display">True Cost Engine</text>
+      <text x="40" y="32" fill="#6ee7b7" font-size="10" class="font-mono">Hidden Fees Exposed</text>
+    </g>
+
+    <!-- Pill 2: Pareto-TOPSIS -->
+    <g transform="translate(195, 0)">
+      <rect width="195" height="42" rx="8" fill="#0f2922" stroke="#0d9488" stroke-width="1" />
+      <circle cx="22" cy="21" r="9" fill="#0d9488" fill-opacity="0.2" />
+      <text x="22" y="25" text-anchor="middle" fill="#2dd4bf" font-size="11" font-weight="700">Σ</text>
+      <text x="40" y="18" fill="#e2e8f0" font-size="12" font-weight="600" class="font-display">Pareto-TOPSIS MCDA</text>
+      <text x="40" y="32" fill="#5eead4" font-size="10" class="font-mono">Vectorized Ranking</text>
+    </g>
+
+    <!-- Pill 3: Monte Carlo -->
+    <g transform="translate(405, 0)">
+      <rect width="180" height="42" rx="8" fill="#0f2922" stroke="#0891b2" stroke-width="1" />
+      <circle cx="22" cy="21" r="9" fill="#0891b2" fill-opacity="0.2" />
+      <text x="22" y="25" text-anchor="middle" fill="#38bdf8" font-size="11" font-weight="700">🎲</text>
+      <text x="40" y="18" fill="#e2e8f0" font-size="12" font-weight="600" class="font-display">Monte Carlo Sim</text>
+      <text x="40" y="32" fill="#7dd3fc" font-size="10" class="font-mono">10,000 Risk Runs</text>
+    </g>
+  </g>
+
+  <!-- Technical Specs Badges Bar (Bottom) -->
+  <g transform="translate(60, 318)">
+    <!-- Badge 1: Tests -->
+    <rect x="0" y="0" width="135" height="28" rx="6" fill="#03211c" stroke="#134e4a" stroke-width="1" />
+    <text x="12" y="18" fill="#94a3b8" font-size="11" font-weight="500" class="font-display">Tests:</text>
+    <text x="52" y="18" fill="#34d399" font-size="11" font-weight="700" class="font-mono">74/74 (100%)</text>
+
+    <!-- Badge 2: Latency -->
+    <rect x="145" y="0" width="125" height="28" rx="6" fill="#03211c" stroke="#134e4a" stroke-width="1" />
+    <text x="157" y="18" fill="#94a3b8" font-size="11" font-weight="500" class="font-display">P50 Latency:</text>
+    <text x="232" y="18" fill="#38bdf8" font-size="11" font-weight="700" class="font-mono">4.8ms</text>
+
+    <!-- Badge 3: Turnitin -->
+    <rect x="280" y="0" width="145" height="28" rx="6" fill="#03211c" stroke="#134e4a" stroke-width="1" />
+    <text x="292" y="18" fill="#94a3b8" font-size="11" font-weight="500" class="font-display">Similarity:</text>
+    <text x="358" y="18" fill="#a7f3d0" font-size="11" font-weight="700" class="font-mono">3.4% JIIT</text>
+
+    <!-- Badge 4: Portals -->
+    <rect x="435" y="0" width="150" height="28" rx="6" fill="#03211c" stroke="#134e4a" stroke-width="1" />
+    <text x="447" y="18" fill="#94a3b8" font-size="11" font-weight="500" class="font-display">Portals:</text>
+    <text x="498" y="18" fill="#fcd34d" font-size="11" font-weight="700" class="font-mono">4 Unified Roles</text>
+  </g>
+
+  <!-- Right Side Interactive Glassmorphic HUD Card -->
+  <g transform="translate(770, 52)" class="floating-hud">
+    <!-- Card Frame -->
+    <rect width="370" height="316" rx="14" fill="url(#cardGrad)" stroke="#14b8a6" stroke-width="1.5" filter="url(#badgeShadow)" />
+    
+    <!-- HUD Header -->
+    <path d="M 0 14 Q 0 0 14 0 L 356 0 Q 370 0 370 14 L 370 42 L 0 42 Z" fill="#0a3d35" />
+    <circle cx="20" cy="21" r="5" fill="#ef4444" />
+    <circle cx="36" cy="21" r="5" fill="#f59e0b" />
+    <circle cx="52" cy="21" r="5" fill="#10b981" />
+    <text x="75" y="25" fill="#e6fffa" font-size="12" font-weight="700" class="font-mono" letter-spacing="0.5">
+      RENTWISE-LIVE-CORE :: MCDA
+    </text>
+
+    <!-- Cost Comparison Section -->
+    <g transform="translate(24, 64)">
+      <text fill="#64748b" font-size="10" font-weight="700" class="font-mono">STICKER PRICE (NOMINAL)</text>
+      <text y="24" fill="#94a3b8" font-size="18" font-weight="600" class="font-display" text-decoration="line-through">
+        ₹ 22,000 / mo
+      </text>
+
+      <text x="175" fill="#10b981" font-size="10" font-weight="700" class="font-mono">TRUE COST OF LIVING</text>
+      <text x="175" y="24" fill="#34d399" font-size="22" font-weight="800" class="font-display">
+        ₹ 34,420 / mo
+      </text>
+      
+      <!-- Breakdown Bar -->
+      <g transform="translate(0, 36)">
+        <rect width="322" height="8" rx="4" fill="#1e293b" />
+        <rect width="206" height="8" rx="4" fill="#10b981" />
+        <rect x="208" width="48" height="8" rx="2" fill="#06b6d4" />
+        <rect x="258" width="34" height="8" rx="2" fill="#f59e0b" />
+        <rect x="294" width="28" height="8" rx="2" fill="#ec4899" />
+      </g>
+    </g>
+
+    <!-- Metric Table Items -->
+    <g transform="translate(24, 136)">
+      <!-- Item 1: TOPSIS -->
+      <rect width="322" height="34" rx="6" fill="#04201b" stroke="#0f766e" stroke-width="0.8" />
+      <text x="12" y="21" fill="#ccfbf1" font-size="11" font-weight="600" class="font-display">Pareto-TOPSIS Rank Score</text>
+      <text x="310" y="21" text-anchor="end" fill="#2dd4bf" font-size="12" font-weight="700" class="font-mono">C* = 0.894 (Rank #1)</text>
+
+      <!-- Item 2: Risk Profile -->
+      <g transform="translate(0, 42)">
+        <rect width="322" height="34" rx="6" fill="#04201b" stroke="#0f766e" stroke-width="0.8" />
+        <text x="12" y="21" fill="#ccfbf1" font-size="11" font-weight="600" class="font-display">95% Monte Carlo VaR</text>
+        <text x="310" y="21" text-anchor="end" fill="#f59e0b" font-size="12" font-weight="700" class="font-mono">₹ 37,250 (Tail Risk +8.2%)</text>
+      </g>
+
+      <!-- Item 3: Epistemic Grounding -->
+      <g transform="translate(0, 84)">
+        <rect width="322" height="34" rx="6" fill="#04201b" stroke="#0f766e" stroke-width="0.8" />
+        <text x="12" y="21" fill="#ccfbf1" font-size="11" font-weight="600" class="font-display">AI Copilot Epistemic Check</text>
+        <text x="310" y="21" text-anchor="end" fill="#34d399" font-size="12" font-weight="700" class="font-mono">100% Grounded / 0 Halluc</text>
+      </g>
+    </g>
+
+    <!-- Card Bottom Pulse Status -->
+    <g transform="translate(24, 288)">
+      <circle cx="6" cy="6" r="4" fill="#10b981" />
+      <text x="18" y="10" fill="#a7f3d0" font-size="10.5" font-weight="600" class="font-mono">
+        ACTIVE REPLICA CLUSTER • PGVECTOR SYNCED
+      </text>
+    </g>
+  </g>
+</svg>

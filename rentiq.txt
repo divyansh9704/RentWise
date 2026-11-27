@@ -1,0 +1,19 @@
+# RentWise / HomeBase — local secret checklist (REDACTED)
+
+This file previously contained live credentials. They have been removed and now live
+only in the gitignored environment files:
+
+- `ai-service/.env`  → `OPENROUTER_API_KEY`, `ORS_API_KEY`, database settings
+- `.env`             → shared Docker/Compose settings
+
+Do not paste real keys into tracked files. Use the placeholders below.
+
+```
+OPENROUTER_API_KEY=sk-or-v1-<redacted>
+ORS_API_KEY=<redacted-base64-token>
+SUPABASE_URL=postgresql://postgres:<password>@db.<project-ref>.supabase.co:5432/postgres
+SUPABASE_PASSWORD=<redacted>
+```
+
+Reminder: rotate any key that was ever stored in plaintext or shared outside
+the environment file.
