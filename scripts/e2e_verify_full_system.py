@@ -19,7 +19,7 @@ except Exception as e:
 # 2. Authenticate Clean Demo Accounts
 creds = {
     "admin": ("admin@rentwise.in", "Admin@RentWise2026!"),
-    "renter": ("shubhankar244001@gmail.com", "Renter@Shubhankar2026!"),
+    "renter": ("renter@rentwise.in", "Renter@RentWise2026!"),
     "agent": ("agent@rentwise.in", "Agent@RentWise2026!"),
     "supervisor": ("supervisor@rentwise.in", "Supervisor@RentWise2026!"),
     "verifier": ("verifier@rentwise.in", "Verifier@RentWise2026!"),
@@ -128,7 +128,7 @@ print("\n--- Testing Two-Way Live Chat Exchange ---")
 # Agent sends message to Renter
 agent_msg_res = requests.post(
     f"{BASE_URL}/api/support/tickets/{ticket_id}/messages",
-    json={"messageText": "Hello Shubhankar, this is Agent Priya. I have reviewed your Copilot chat regarding clause 4. How can I assist you?"},
+    json={"messageText": "Hello, this is Agent Priya. I have reviewed your Copilot chat regarding clause 4. How can I assist you?"},
     headers=agent_headers
 )
 if agent_msg_res.status_code in (200, 201):

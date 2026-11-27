@@ -4,7 +4,7 @@ import re
 import urllib.request
 import json
 
-BASE_DIR = r"C:\Users\Shubhankar Kumar\Downloads\majorproj\majorproj\Homebase-main"
+BASE_DIR = os.path.abspath(os.path.join(os.path.dirname(__file__), "..", ".."))
 FRONTEND_DIR = os.path.join(BASE_DIR, "frontend")
 
 def print_header(title):

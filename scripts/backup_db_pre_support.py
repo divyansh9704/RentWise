@@ -9,7 +9,7 @@ conn = psycopg2.connect(
     port=5432,
     dbname='neondb',
     user='neondb_owner',
-    password='npg_iZwm3EWDv6Os',
+    password=os.environ.get('DB_PASSWORD', ''),
     sslmode='require'
 )
 cur = conn.cursor()

@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/rentwise-hero-banner.svg?v=2.4" alt="RentWise Hero Banner" width="100%" />
+  <img src="assets/rentwise-hero-banner.svg" alt="RentWise Hero Banner" width="100%" />
 </p>
 
 <p align="center">
@@ -9,7 +9,6 @@
   <a href="#-3-tier-distributed-system-architecture"><img src="https://img.shields.io/badge/FastAPI-0.115%20%7C%20Python%203.12-009688?style=for-the-badge&logo=fastapi&logoColor=white" alt="FastAPI" /></a>
   <a href="#-3-tier-distributed-system-architecture"><img src="https://img.shields.io/badge/React%2018.3-Vite%205.4%20%7C%20TypeScript-61dafb?style=for-the-badge&logo=react&logoColor=black" alt="React 18" /></a>
   <a href="#-database--vector-infrastructure"><img src="https://img.shields.io/badge/PostgreSQL%2016-Neon%20Serverless%20%2B%20pgvector-4169e1?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL" /></a>
-  <a href="#-academic--institutional-metadata"><img src="https://img.shields.io/badge/Turnitin%20Similarity-3.4%25%20(Verified)-10b981?style=for-the-badge&logo=buffer&logoColor=white" alt="Turnitin" /></a>
   <a href="#-security-data-protection--dpdp-act-2023"><img src="https://img.shields.io/badge/Data%20Protection-DPDP%20Act%202023%20Compliant-f59e0b?style=for-the-badge&logo=shield&logoColor=white" alt="DPDP Act" /></a>
   <a href="#-empirical-benchmarks--performance-metrics"><img src="https://img.shields.io/badge/Latency-Sub--5ms%20In--Memory%20P50-10b981?style=for-the-badge&logo=speedtest&logoColor=white" alt="Latency" /></a>
   <a href="#-why-100-docker-free-bare-metal-native-architecture"><img src="https://img.shields.io/badge/Architecture-100%25%20Docker--Free%20Native-0ea5e9?style=for-the-badge&logo=powershell&logoColor=white" alt="Bare Metal" /></a>
@@ -17,30 +16,9 @@
 
 ---
 
-## 🏛️ Academic & Institutional Metadata
-
-> **Capstone Major Project (Academic Year 2025–2026)**  
-> **Department of Computer Science & Engineering and Information Technology**  
-> **Jaypee Institute of Information Technology (JIIT), Sector-62, Noida, Uttar Pradesh, India**
-
-- **Project Title:** RentWise: AI-Powered Rental Decision Platform (formerly Homebase / RENTIQ)
-- **Student Authors:**
-  - **Divyansh Sharma** (Enrollment No. `23103358`) — Lead System Architect & Full-Stack Engineer
-  - **Shubhankar Kumar** (Enrollment No. `23103179`) — AI & Backend Systems Engineer
-  - **Divya Azad** (Enrollment No. `23103350`) — Frontend UI/UX & Data Analytics Engineer
-- **Project Supervisor:** **Dr. Tribhuwan Tiwari**, Assistant Professor (Senior Grade), Department of CSE & IT
-- **Turnitin Originality Index:** **3.4%** (Institutional Compliance Floor: `< 15.0%`)
-- **Automated Verification:** **74 / 74 test suites passing (100% pass rate)** across Unit, Integration, and E2E layers.
-- **Documentation Suite:**
-  - 📄 **[Final Major Project Report (PDF)](docs/reports/Final_Report_Rentwise.pdf)** — Complete 100+ page institutional thesis report.
-  - 📘 **[Comprehensive Viva Voce Preparation Guide (Markdown)](docs/viva/RentWise_Viva_Prep_Doc.md)** — In-depth architectural defense and 20+ examiner speaking points.
-  - 📕 **[Comprehensive Viva Voce Preparation Guide (PDF)](docs/viva/RentWise_Viva_Prep_Doc.pdf)** — Publication-grade compiled defense guide.
-
----
-
 ## 🧭 Executive Summary & The Problem Statement
 
-Over **38 million students and young professionals** migrate annually across India's top urban economic hubs (Delhi-NCR, Bengaluru, Pune, Hyderabad, and Mumbai). Despite high digital penetration, India's residential rental market remains fundamentally broken due to **severe information asymmetry, misleading broker advertisements, phantom listings, and concealed financial traps**.
+Over **38 million students and young professionals** migrate annually across India's top urban economic corridors (Delhi-NCR, Bengaluru, Pune, Hyderabad, and Mumbai). Despite high digital penetration, India's residential rental market remains fundamentally broken due to **severe information asymmetry, misleading broker advertisements, phantom listings, and concealed financial traps**.
 
 ### The "Nominal vs. True Cost" Trap
 Legacy Indian rental aggregators (MagicBricks, 99acres, Housing.com, NoBroker) exclusively advertise **nominal sticker rent**. In reality, nominal rent accounts for only **55% to 65%** of a tenant's actual monthly out-of-pocket cash drain:
@@ -70,7 +48,7 @@ Legacy Indian rental aggregators (MagicBricks, 99acres, Housing.com, NoBroker) e
 RentWise is engineered as a high-performance, polyglot 3-tier distributed microservices platform with clear separation of concerns:
 
 <p align="center">
-  <img src="assets/rentwise-architecture-diagram.svg?v=2.4" alt="RentWise Architecture Diagram" width="100%" />
+  <img src="assets/rentwise-architecture-diagram.svg" alt="RentWise Architecture Diagram" width="100%" />
 </p>
 
 ### Architectural Tier Breakdown
@@ -114,7 +92,7 @@ RentWise is engineered as a high-performance, polyglot 3-tier distributed micros
 ## 🧮 Mathematical & Algorithmic Foundations
 
 <p align="center">
-  <img src="assets/rentwise-algorithm-pipeline.svg?v=2.4" alt="RentWise Algorithmic Pipeline" width="100%" />
+  <img src="assets/rentwise-algorithm-pipeline.svg" alt="RentWise Algorithmic Pipeline" width="100%" />
 </p>
 
 ### 1. True Cost of Living Formulation
@@ -171,7 +149,7 @@ $$X_{\text{sim}}^{(k)} = R_i + E_i \cdot e^{\mathcal{N}(\mu_E, \sigma_E^2)} + C_
 ## 📊 Empirical Architectural & Competitive Comparison
 
 <p align="center">
-  <img src="assets/rentwise-benchmark-comparison.svg?v=2.4" alt="RentWise Benchmark Comparison" width="100%" />
+  <img src="assets/rentwise-benchmark-comparison.svg" alt="RentWise Benchmark Comparison" width="100%" />
 </p>
 
 | Dimension | RentWise Platform | MagicBricks / 99acres | Housing.com | NoBroker | Zillow (US) |
@@ -321,14 +299,14 @@ docker compose down
 
 ---
 
-## 🔑 Demo & Viva Evaluation Credentials
+## 🔑 Demo & Evaluation Credentials
 
 For examiners, evaluators, and peer reviewers, pre-seeded accounts across all four portals are configured:
 
 | Portal Role | Email Address | Password | Primary Capabilities |
 | :--- | :--- | :--- | :--- |
 | **Platform Admin** | `admin@rentwise.in` | `Admin@RentWise2026!` | Telemetry, RBAC, System Audits |
-| **Tenant / Renter** | `shubhankar244001@gmail.com` | `Renter@Shubhankar2026!` | True Cost Search, What-If Sim, AI Copilot |
+| **Tenant / Renter** | `renter@rentwise.in` | `Renter@RentWise2026!` | True Cost Search, What-If Sim, AI Copilot |
 | **Support Agent** | `agent@rentwise.in` | `Agent@RentWise2026!` | Active Chat Queue, Ticket Resolution |
 | **Support Supervisor** | `supervisor@rentwise.in` | `Supervisor@RentWise2026!` | Queue Escalation, Agent Performance |
 | **Property Partner** | `partner_p1_test@rentwise.in` | `Partner@RentWise2026!` | Listing Ingestion, Pricing Config |
@@ -345,21 +323,18 @@ For examiners, evaluators, and peer reviewers, pre-seeded accounts across all fo
 
 ---
 
-## 👥 Authors & Academic Credits
+## 👨‍💻 Creator & Lead Architect
 
-Developed as the **B.Tech Capstone Major Project** at **Jaypee Institute of Information Technology (JIIT), Sector-62, Noida**:
+Developed, engineered, and maintained by **Divyansh Sharma** ([@divyansh9704](https://github.com/divyansh9704)):
 
 <p align="center">
-  <a href="https://github.com/divyansh9704"><img src="https://img.shields.io/badge/Divyansh%20Sharma-Lead%20Architect-10b981?style=for-the-badge&logo=github&logoColor=white" alt="Divyansh Sharma" /></a>
-  <a href="https://github.com/divyansh9704"><img src="https://img.shields.io/badge/Shubhankar%20Kumar-AI%20%26%20Backend-0ea5e9?style=for-the-badge&logo=github&logoColor=white" alt="Shubhankar Kumar" /></a>
-  <a href="https://github.com/divyansh9704"><img src="https://img.shields.io/badge/Divya%20Azad-Frontend%20%26%20Analytics-f59e0b?style=for-the-badge&logo=github&logoColor=white" alt="Divya Azad" /></a>
+  <a href="https://github.com/divyansh9704"><img src="https://img.shields.io/badge/GitHub-divyansh9704-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub Profile" /></a>
+  <a href="https://github.com/divyansh9704/RentWise"><img src="https://img.shields.io/badge/RentWise-Lead%20Architect-10b981?style=for-the-badge&logo=shield&logoColor=white" alt="RentWise" /></a>
+  <a href="mailto:support@rentwise.in"><img src="https://img.shields.io/badge/Contact-support%40rentwise.in-0ea5e9?style=for-the-badge&logo=mail.ru&logoColor=white" alt="Email" /></a>
 </p>
-
-- **Supervisor:** **Dr. Tribhuwan Tiwari**, Assistant Professor (Senior Grade), Department of CSE & IT, JIIT Noida
-- **Contact:** `support@rentwise.in` / `23103358@mail.jiit.ac.in`
 
 ---
 
 <p align="center">
-  <sub>© 2025–2026 RentWise. Jaypee Institute of Information Technology. Distributed under the MIT License.</sub>
+  <sub>© 2026 RentWise. Built and architected by Divyansh Sharma. Distributed under the MIT License.</sub>
 </p>

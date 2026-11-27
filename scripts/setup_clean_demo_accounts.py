@@ -47,9 +47,9 @@ demo_accounts = [
         "primary_role": "ROLE_ADMIN"
     },
     {
-        "name": "Shubhankar Kumar",
-        "email": "shubhankar244001@gmail.com",
-        "password": "Renter@Shubhankar2026!",
+        "name": "Verified Renter",
+        "email": "renter@rentwise.in",
+        "password": "Renter@RentWise2026!",
         "roles": ["ROLE_RENTER"],
         "primary_role": "ROLE_RENTER"
     },

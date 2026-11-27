@@ -30,9 +30,9 @@ print_header("RENTWISE — SECOND-PASS VERIFICATION: TESTS 1 THROUGH 10")
 
 # Step 0: Authenticate Personas
 print("\n--- Authenticating Personas ---")
-renter_token, renter_data = login("shubhankar244001@gmail.com", "Password123!")
+renter_token, renter_data = login("renter@rentwise.in", "Password123!")
 assert_true("ROLE_RENTER" in renter_data["roles"] and "ROLE_ADMIN" not in renter_data["roles"] and "ROLE_SUPPORT_AGENT" not in renter_data["roles"], 
-            "Shubhankar Kumar is verified as STRICT ROLE_RENTER (no admin/employee leakage)")
+            "Verified Renter is verified as STRICT ROLE_RENTER (no admin/employee leakage)")
 
 agent_token, agent_data = login("agent@rentwise.in", "Password123!")
 assert_true("ROLE_SUPPORT_AGENT" in agent_data["roles"], "Support Agent authenticated (ROLE_SUPPORT_AGENT)")
@@ -134,7 +134,7 @@ assert_true(t1_reclaimed["status"] == "IN_PROGRESS", "Reopened case returned to 
 
 # New message can be sent
 resumed_msg = requests.post(f"{BASE_URL}/api/support/tickets/{t1_id}/messages", headers=agent_headers, json={
-    "messageText": "Welcome back Shubhankar. Reviewing the maintenance surcharge now.",
+    "messageText": "Welcome back. Reviewing the maintenance surcharge now.",
     "clientMessageId": f"t1-agent-resumed-{int(time.time())}"
 })
 assert_true(resumed_msg.status_code == 201, "Chat reactivated: Agent sent message in reopened case")
@@ -191,7 +191,7 @@ assert_true(t1_taken["assignedAgentName"] == supervisor_data["name"], f"Assigned
 
 # Supervisor sends message in chat
 super_msg = requests.post(f"{BASE_URL}/api/support/tickets/{t1_id}/messages", headers=super_headers, json={
-    "messageText": "Hello Shubhankar, I am the Support Supervisor. I have contacted the regional partner lead.",
+    "messageText": "Hello, I am the Support Supervisor. I have contacted the regional partner lead.",
     "clientMessageId": f"t1-super-msg-{int(time.time())}"
 })
 assert_true(super_msg.status_code == 201, "Supervisor sent message in active chat")
@@ -369,8 +369,8 @@ assert_true(be_health.status_code == 200 and be_health.json().get("status") == "
 users_resp = requests.get(f"{BASE_URL}/api/admin/users", headers=admin_headers)
 assert_true(users_resp.status_code == 200, "Admin can query user accounts")
 users = users_resp.json()
-shubhankar = next((u for u in users if u["email"] == "shubhankar244001@gmail.com"), None)
-assert_true(shubhankar is not None, "Shubhankar Kumar user account exists")
-assert_true(shubhankar["roles"] == ["ROLE_RENTER"], f"Shubhankar Kumar strictly preserved with roles: {shubhankar['roles']}")
+renter_usr = next((u for u in users if u["email"] == "renter@rentwise.in"), None)
+assert_true(renter_usr is not None, "Renter user account exists")
+assert_true(renter_usr["roles"] == ["ROLE_RENTER"], f"Renter strictly preserved with roles: {renter_usr['roles']}")
 
 print_header("ALL 10 TESTS VERIFIED AND PASSED WITH 100% SUCCESS!")

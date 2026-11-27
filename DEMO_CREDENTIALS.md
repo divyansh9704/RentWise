@@ -9,7 +9,7 @@ This document provides independent, verified credentials for evaluating the four
 | Portal | Role | Email | Password | Primary Capabilities |
 |---|---|---|---|---|
 | **Admin Control Center** | Administrator (`ROLE_ADMIN`, `ROLE_SUPER_ADMIN`) | `admin@rentwise.in` | `Admin@RentWise2026!` | Platform KPIs, Renter/Employee/Partner Governance, Role Provisioning, Moderation, Support Oversight, Audit Logs |
-| **Renter Portal** | Genuine Tenant (`ROLE_RENTER`) | `shubhankar244001@gmail.com` | `Renter@Shubhankar2026!` | Property Exploration, AI Match, Financial Resilience, Compare Matrix, Saved Listings, AI Copilot, My Enquiries, My Visits, My Support Tickets & 2-Way Live Chat |
+| **Renter Portal** | Genuine Tenant (`ROLE_RENTER`) | `renter@rentwise.in` | `Renter@RentWise2026!` | Property Exploration, AI Match, Financial Resilience, Compare Matrix, Saved Listings, AI Copilot, My Enquiries, My Visits, My Support Tickets & 2-Way Live Chat |
 | **Support Specialist** | Support Agent (`ROLE_SUPPORT_AGENT`) | `agent@rentwise.in` | `Agent@RentWise2026!` | Live RED Incoming Support Alerts, Atomic Ticket Pickup, 2-Way Live Chat with Renters, Internal Notes, Ticket Escalation |
 | **Support Supervisor** | Supervisor (`ROLE_SUPPORT_SUPERVISOR`, `ROLE_OPERATIONS`) | `supervisor@rentwise.in` | `Supervisor@RentWise2026!` | Red Alerts, Ticket Reassignment, Escalation Review & Resolution, Queue Monitoring |
 | **Property Verifier** | Verifier (`ROLE_PROPERTY_VERIFIER`) | `verifier@rentwise.in` | `Verifier@RentWise2026!` | Partner Listing Moderation Queue, Listing Verification Checklist, Approval/Rejection with Feedback |
@@ -20,7 +20,7 @@ This document provides independent, verified credentials for evaluating the four
 ## 2. Recommended Demonstration Workflows
 
 ### Flow A: Renter Exploration & AI Copilot Human Handoff (Red Alert Flow)
-1. Sign in as Renter (`shubhankar244001@gmail.com`).
+1. Sign in as Renter (`renter@rentwise.in`).
 2. Explore listings, view Price Fairness Badges, Commute Times, and AI Recommendations.
 3. Open **RentWise Copilot** (bottom right or top nav).
 4. Ask a question or click **Connect to Human Agent**.

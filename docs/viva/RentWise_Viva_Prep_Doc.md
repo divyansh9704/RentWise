@@ -8,11 +8,7 @@
 - **Department**: Department of Computer Science & Engineering and Information Technology
 - **Degree**: Bachelor of Technology in Computer Science & Engineering
 - **Project Title**: RentWise: AI-Powered Rental Decision Platform (formerly Homebase / RENTIQ)
-- **Student Authors**:
-  - **Divyansh Sharma** (Enrollment No. 23103358)
-  - **Shubhankar Kumar** (Enrollment No. 23103179)
-  - **Divya Azad** (Enrollment No. 23103350)
-- **Project Supervisor**: **Dr. Tribhuwan Tiwari**, Assistant Professor (Senior Grade), Department of CSE & IT
+- **Lead System Architect & Author**: **Divyansh Sharma** (Enrollment No. 23103358)
 - **Academic Year**: 2025 – 2026
 - **Turnitin Similarity Index**: **3.4%** (Well within institutional limit of 15.0%)
 - **Automated Test Suite**: **74 automated test cases** across all tiers (100% pass rate)

@@ -450,7 +450,7 @@ def compile_pdf():
 
     footer_template = """
     <div style="font-size: 7.5pt; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; color: #64748b; width: 100%; border-top: 0.75px solid #cbd5e1; padding-top: 3px; margin: 0 16mm; display: flex; justify-content: space-between; align-items: center;">
-      <span>Authors: Divyansh Sharma, Shubhankar Kumar, Divya Azad &bull; Supervisor: Dr. Tribhuwan Tiwari</span>
+      <span>Author &amp; Lead Architect: Divyansh Sharma</span>
       <span>Page <span class="pageNumber"></span> of <span class="totalPages"></span></span>
     </div>
     """

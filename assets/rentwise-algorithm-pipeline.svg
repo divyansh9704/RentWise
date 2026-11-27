@@ -1,22 +1,11 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 520" width="100%" height="100%">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 520" width="1100" height="520">
   <defs>
     <linearGradient id="pipeBg" x1="0%" y1="0%" x2="100%" y2="100%">
       <stop offset="0%" stop-color="#0a101d" />
       <stop offset="100%" stop-color="#041a15" />
     </linearGradient>
-    <linearGradient id="stepGrad" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#10b981" />
-      <stop offset="100%" stop-color="#06b6d4" />
-    </linearGradient>
     <style>
-      @keyframes flow {
-        to { stroke-dashoffset: -32; }
-      }
-      .anim-flow {
-        stroke-dasharray: 4, 4;
-        animation: flow 1.2s linear infinite;
-      }
-      .font-sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif; }
+      .font-sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; }
       .font-mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
     </style>
   </defs>
@@ -29,7 +18,7 @@
       Algorithmic Pipeline: Vectorized Pareto-TOPSIS &amp; Stochastic Monte Carlo
     </text>
     <text y="24" class="font-mono" font-size="12" fill="#5eead4">
-      5-STAGE MATHEMATICAL FORMULATION WITH PARALLEL 10,000-ITERATION FINANCIAL STRESS TESTING
+      ARCHITECT: DIVYANSH SHARMA • 5-STAGE FORMULATION WITH PARALLEL 10,000-ITERATION FINANCIAL STRESS TESTING
     </text>
   </g>
 
@@ -56,7 +45,9 @@
     </g>
 
     <!-- Connector 1 -->
-    <path d="M 180 115 L 200 115" stroke="#10b981" stroke-width="2" class="anim-flow" />
+    <path d="M 180 115 L 200 115" stroke="#10b981" stroke-width="2" stroke-dasharray="4,4">
+      <animate attributeName="stroke-dashoffset" values="0;-16" dur="0.8s" repeatCount="indefinite" />
+    </path>
 
     <!-- Stage 2 -->
     <g transform="translate(200, 0)">
@@ -78,7 +69,9 @@
     </g>
 
     <!-- Connector 2 -->
-    <path d="M 380 115 L 400 115" stroke="#14b8a6" stroke-width="2" class="anim-flow" />
+    <path d="M 380 115 L 400 115" stroke="#14b8a6" stroke-width="2" stroke-dasharray="4,4">
+      <animate attributeName="stroke-dashoffset" values="0;-16" dur="0.8s" repeatCount="indefinite" />
+    </path>
 
     <!-- Stage 3 -->
     <g transform="translate(400, 0)">
@@ -100,7 +93,9 @@
     </g>
 
     <!-- Connector 3 -->
-    <path d="M 580 115 L 600 115" stroke="#06b6d4" stroke-width="2" class="anim-flow" />
+    <path d="M 580 115 L 600 115" stroke="#06b6d4" stroke-width="2" stroke-dasharray="4,4">
+      <animate attributeName="stroke-dashoffset" values="0;-16" dur="0.8s" repeatCount="indefinite" />
+    </path>
 
     <!-- Stage 4 -->
     <g transform="translate(600, 0)">
@@ -123,7 +118,9 @@
     </g>
 
     <!-- Connector 4 -->
-    <path d="M 780 115 L 800 115" stroke="#0284c7" stroke-width="2" class="anim-flow" />
+    <path d="M 780 115 L 800 115" stroke="#0284c7" stroke-width="2" stroke-dasharray="4,4">
+      <animate attributeName="stroke-dashoffset" values="0;-16" dur="0.8s" repeatCount="indefinite" />
+    </path>
 
     <!-- Stage 5 -->
     <g transform="translate(800, 0)">

@@ -30,9 +30,9 @@ print_header("RENTWISE SUPPORT LIFECYCLE & PLATFORM REFINEMENT E2E SUITE")
 
 # Authenticate test personas
 print("\n--- Authenticating Personas ---")
-renter_token, renter_data = login("shubhankar244001@gmail.com", "Password123!")
+renter_token, renter_data = login("renter@rentwise.in", "Password123!")
 assert_true("ROLE_RENTER" in renter_data["roles"] and "ROLE_ADMIN" not in renter_data["roles"], 
-            "Shubhankar Kumar is verified as STRICT ROLE_RENTER (no admin/employee leakage)")
+            "Renter is verified as STRICT ROLE_RENTER (no admin/employee leakage)")
 
 agent_token, agent_data = login("agent@rentwise.in", "Password123!")
 assert_true("ROLE_SUPPORT_AGENT" in agent_data["roles"], "Support Agent authenticated")
@@ -105,7 +105,7 @@ assert_true(claim_resp2.status_code != 200 or "already claimed" in claim_resp2.t
 print_header("TEST C: Two-Way Live Chat with Strict Deduplication")
 msg_client_id_1 = f"client-msg-agent-{int(time.time())}"
 agent_msg = {
-    "messageText": "Hello Shubhankar, I am looking into your Indiranagar deposit query right now.",
+    "messageText": "Hello, I am looking into your Indiranagar deposit query right now.",
     "clientMessageId": msg_client_id_1
 }
 m_resp1 = requests.post(f"{BASE_URL}/api/support/tickets/{ticket1_id}/messages", headers=agent_headers, json=agent_msg)

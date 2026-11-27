@@ -7,7 +7,7 @@ DB_NAME = os.environ.get("DB_NAME", "neondb")
 if "?" in DB_NAME:
     DB_NAME = DB_NAME.split("?")[0]
 DB_USER = os.environ.get("DB_USER", "neondb_owner")
-DB_PASS = os.environ.get("DB_PASSWORD", "npg_iZwm3EWDv6Os")
+DB_PASS = os.environ.get("DB_PASSWORD", "")
 
 conn = psycopg2.connect(
     host=DB_HOST,
